@@ -1,3 +1,59 @@
 # WMK Steel Warriors
 
-Simulador de combate robótico, animação e treinamento em 3D.
+![WMK Steel Warriors](assets/logo.svg)
+
+**Simulador independente de robótica esportiva, combate e animação 3D — v0.1.0 Alpha.**
+
+Crie sua identidade no Circuito Ferronexo: equipes de engenharia disputam duelos esportivos entre máquinas humanoides. O jogador pilota, treina e programa sequências de movimentos. Todos os modelos, personagens e elementos gráficos deste protótipo foram desenhados para este projeto.
+
+## Executar
+
+```powershell
+git clone https://github.com/WalneyNF/WMK-Steel-Warriors.git
+cd WMK-Steel-Warriors
+python -m http.server 8080
+```
+
+Abra http://localhost:8080. Também funciona com Live Server do VS Code. Requer navegador com WebGL e conexão para carregar Three.js r128 (CDN). Sem instalação npm para jogar.
+
+GitHub Pages: em Settings → Pages → Deploy from a branch → main / (root) → Save. Depois da publicação, o endereço será https://walneynf.github.io/WMK-Steel-Warriors/.
+
+## Protótipo
+
+- Arena industrial 3D, três chassis originais com atributos diferentes e robôs articulados procedurais.
+- Duelo contra bot de regras, treino livre e seleção de oponentes.
+- Golpes, guarda, esquiva, danças, comemorações, energia, aquecimento, dano simplificado e placar.
+- Treinador: gravar uma sequência de presets, reproduzir, exportar/importar JSON e salvar no navegador.
+- Modo autônomo experimental: executar sequências ensinadas repetidamente em duelo.
+- Três câmeras, controle por teclado e botões na interface.
+- Não há física rígida articulada, IK, aprendizado de máquina, captura por webcam nem editor de keyframes nesta versão.
+
+## Controles
+
+| Tecla | Ação |
+|---|---|
+| W/S | Avançar/recuar em relação ao adversário |
+| A/D | Circular |
+| J/K/L/U/I/O | Jab, direto, gancho, uppercut, chute, combo |
+| Espaço | Guarda enquanto pressionada |
+| Q/E | Esquivas |
+| 1/2/3 | Danças e comemoração |
+| C | Alternar câmera |
+| P | Pausar |
+
+## Documentação
+
+- [Pesquisa de mercado](manuais/pesquisa.html)
+- [Manual do jogador e treinamento](manuais/manual.html)
+- [Arquitetura e próximos passos](manuais/arquitetura.html)
+- [Roadmap](roadmap.html)
+
+## Testes
+
+Com Node.js 18+ instalado, execute `node --test tests/combat.test.cjs`. Testes de lógica não substituem validação visual WebGL.
+
+## Licença e créditos
+
+MIT — código e arte original do projeto. Three.js é uma dependência externa sob licença MIT ([licença](https://github.com/mrdoob/three.js/blob/r128/LICENSE)). Nomes de trabalho ainda não passaram por busca de anterioridade de marcas. A pesquisa cita jogos externos apenas para análise comparativa, sem reutilizar seus recursos.
+
+**Walney Moreira Klein — walneyk@hotmail.com**
