@@ -2,11 +2,18 @@
 
 ![WMK Steel Warriors](assets/logo.svg)
 
-**Simulador independente de robótica esportiva, combate e animação 3D — v0.5.0 Arcade.**
+**Simulador independente de robótica esportiva, combate e animação 3D — v0.6.0 Kinetic.**
 
 Crie sua identidade no Circuito Ferronexo: equipes de engenharia disputam duelos esportivos entre máquinas humanoides. O jogador pilota, treina e programa sequências de movimentos. Todos os modelos, personagens e elementos gráficos deste protótipo foram desenhados para este projeto.
 
 **Criado por Walney Moreira Klein — walneyk@hotmail.com**
+
+## Novidades 0.6.0 — Kinetic Boxing
+
+- Quatro clips JSON, interpolação de poses, variantes, punhos ampliados, guarda dinâmica básica e impactos aproximados por punho.
+- Impulso amortecido, áudio metálico sintetizado, câmera próxima, controle de velocidade.
+- [Animation Lab](experiments/animation-lab.html) esquemático e [manual técnico](manuais/kinetic.html).
+- Academia usa o motor atualizado. Validação visual ainda pendente.
 
 ## Novidades 0.5.0 — Arcade Academy
 

@@ -1,0 +1,7 @@
+(function(root){'use strict';
+const channels=['sx','sy','sz','ex','tw','lean','drop','hip','knee'];
+function validate(d){if(!d||d.version!==1||!d.clips)throw Error('Animações inválidas');const out={};for(const name of ['jab','cross','hook','upper']){const c=d.clips[name];if(!c||!Number.isFinite(c.duration)||c.duration<.15||c.duration>3||!Number.isFinite(c.hit)||c.hit<=0||c.hit>=1||!Array.isArray(c.frames)||c.frames.length<2||c.frames.length>100||c.frames[0].t!==0||c.frames.at(-1).t!==1)throw Error('Clip inválido: '+name);let last=-1;const frames=c.frames.map(p=>{if(!Number.isFinite(p.t)||p.t<=last||p.t>1||channels.some(k=>!Number.isFinite(p[k])||Math.abs(p[k])>3.2))throw Error('Pose inválida: '+name);last=p.t;return Object.fromEntries(['t',...channels].map(k=>[k,p[k]]));});out[name]={duration:c.duration,hit:c.hit,frames};}return out;}
+function sample(c,t){t=Math.max(0,Math.min(1,t));let i=1;while(i<c.frames.length-1&&c.frames[i].t<t)i++;const a=c.frames[i-1],b=c.frames[i],u=(t-a.t)/(b.t-a.t),s=u*u*(3-2*u);return Object.fromEntries(channels.map(k=>[k,a[k]+(b[k]-a[k])*s]));}
+function segmentDistance(a,b,p){const v=b.map((x,i)=>x-a[i]),w=p.map((x,i)=>x-a[i]),den=v.reduce((s,x)=>s+x*x,0),t=den?Math.max(0,Math.min(1,v.reduce((s,x,i)=>s+x*w[i],0)/den)):0;return Math.hypot(...a.map((x,i)=>x+v[i]*t-p[i]));}
+const api={validate,sample,segmentDistance};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.WMKKinetic=api;
+})(typeof window!=='undefined'?window:globalThis);
