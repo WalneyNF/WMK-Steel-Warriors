@@ -2,11 +2,19 @@
 
 ![WMK Steel Warriors](assets/logo.svg)
 
-**Simulador independente de robótica esportiva, combate e animação 3D — v0.2.0 Alpha.**
+**Simulador independente de robótica esportiva, combate e animação 3D — v0.3.0 Alpha.**
 
 Crie sua identidade no Circuito Ferronexo: equipes de engenharia disputam duelos esportivos entre máquinas humanoides. O jogador pilota, treina e programa sequências de movimentos. Todos os modelos, personagens e elementos gráficos deste protótipo foram desenhados para este projeto.
 
 **Criado por Walney Moreira Klein — walneyk@hotmail.com**
+
+## Novidades 0.3.0 — Dual Stick Arcade
+
+- Arena acima, dois joysticks permanentes abaixo, jogador inicialmente à esquerda na câmera lateral.
+- WASD e setas representam as posições dos dois controles; toque também funciona.
+- Matriz e oito presets externos em [presets/arcade.json](presets/arcade.json).
+- Reconhecimento de sequências com janela de tempo, biblioteca de presets nomeados, importação e exportação.
+- [Manual Arcade e edição do JSON](manuais/arcade.html).
 
 ## Novidades 0.2.0
 

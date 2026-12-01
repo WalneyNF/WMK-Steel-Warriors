@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "windowMs": 1800,
+  "matrix": {
+    "N": {
+      "L": "jab",
+      "R": "cross",
+      "U": "upper",
+      "D": "hook"
+    },
+    "U": {
+      "L": "jab",
+      "R": "cross",
+      "U": "upper",
+      "D": "hook"
+    },
+    "D": {
+      "L": "jab",
+      "R": "cross",
+      "U": "guardHigh",
+      "D": "guardLow"
+    },
+    "L": {
+      "L": "dodgeL",
+      "R": "cross",
+      "U": "dodgeL",
+      "D": "hook"
+    },
+    "R": {
+      "L": "cross",
+      "R": "dodgeR",
+      "U": "dodgeR",
+      "D": "hook"
+    }
+  },
+  "presets": [
+    {
+      "id": "pressure",
+      "name": "Pressão Noturna",
+      "category": "boxe",
+      "trigger": [
+        "N:L",
+        "N:L",
+        "N:R"
+      ],
+      "moves": [
+        "jab",
+        "jab",
+        "cross",
+        "hook"
+      ]
+    },
+    {
+      "id": "wings",
+      "name": "Asas de Aço",
+      "category": "boxe",
+      "trigger": [
+        "N:D",
+        "N:U",
+        "N:R"
+      ],
+      "moves": [
+        "hook",
+        "upper",
+        "cross"
+      ]
+    },
+    {
+      "id": "storm",
+      "name": "Tempestade",
+      "category": "boxe",
+      "trigger": [
+        "N:L",
+        "N:R",
+        "N:L",
+        "N:R"
+      ],
+      "moves": [
+        "jab",
+        "cross",
+        "jab",
+        "cross"
+      ]
+    },
+    {
+      "id": "lunar",
+      "name": "Impacto Lunar",
+      "category": "boxe",
+      "trigger": [
+        "U:L",
+        "U:R",
+        "N:U"
+      ],
+      "moves": [
+        "jab",
+        "cross",
+        "upper"
+      ]
+    },
+    {
+      "id": "counter",
+      "name": "Contra-ataque Sombrio",
+      "category": "defesa",
+      "trigger": [
+        "D:U",
+        "L:L",
+        "N:R"
+      ],
+      "moves": [
+        "dodgeL",
+        "cross",
+        "hook"
+      ]
+    },
+    {
+      "id": "nightdance",
+      "name": "Dança da Meia-Noite",
+      "category": "dança",
+      "trigger": [
+        "N:U",
+        "N:D",
+        "N:U",
+        "N:D"
+      ],
+      "moves": [
+        "dance",
+        "wave",
+        "victory"
+      ]
+    },
+    {
+      "id": "classic",
+      "name": "Um-dois clássico",
+      "category": "boxe",
+      "trigger": [],
+      "moves": [
+        "jab",
+        "cross"
+      ]
+    },
+    {
+      "id": "celebrate",
+      "name": "Vitória orbital",
+      "category": "dança",
+      "trigger": [],
+      "moves": [
+        "wave",
+        "victory"
+      ]
+    }
+  ]
+}
