@@ -6,12 +6,20 @@
 
 Crie sua identidade no Circuito Ferronexo: equipes de engenharia disputam duelos esportivos entre máquinas humanoides. O jogador pilota, treina e programa sequências de movimentos. Todos os modelos, personagens e elementos gráficos deste protótipo foram desenhados para este projeto.
 
-## Executar
+## Executar no Windows (recomendado)
+
+1. Baixe o ZIP da branch main e extraia todos os arquivos.
+2. Clique duas vezes em `iniciar-servidor.bat`. O script detecta Python 3 (`py -3` ou `python`), inicia um servidor restrito ao computador local e abre o navegador automaticamente.
+3. Mantenha a janela do servidor aberta. Para encerrar, pressione Ctrl+C.
+
+A porta padrão é 8080. Caso esteja ocupada, execute `iniciar-servidor.bat 8081` no terminal. Requer Python 3 instalado; o Three.js continua sendo carregado pela internet.
+
+## Executar manualmente
 
 ```powershell
 git clone https://github.com/WalneyNF/WMK-Steel-Warriors.git
 cd WMK-Steel-Warriors
-python -m http.server 8080
+python -m http.server 8080 --bind 127.0.0.1
 ```
 
 Abra http://localhost:8080. Também funciona com Live Server do VS Code. Requer navegador com WebGL e conexão para carregar Three.js r128 (CDN). Sem instalação npm para jogar.
