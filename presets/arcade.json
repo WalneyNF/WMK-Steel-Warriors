@@ -1,36 +1,42 @@
 {
   "version": 1,
-  "windowMs": 1800,
+  "windowMs": 2500,
+  "chordMs": 85,
   "matrix": {
     "N": {
+      "N": "idle",
       "L": "jab",
       "R": "cross",
-      "U": "upper",
-      "D": "hook"
-    },
-    "U": {
-      "L": "jab",
-      "R": "cross",
-      "U": "upper",
-      "D": "hook"
-    },
-    "D": {
-      "L": "jab",
-      "R": "cross",
-      "U": "guardHigh",
-      "D": "guardLow"
+      "U": "highPunch",
+      "D": "bodyJab"
     },
     "L": {
-      "L": "dodgeL",
-      "R": "cross",
-      "U": "dodgeL",
-      "D": "hook"
+      "N": "back",
+      "L": "retreatJab",
+      "R": "counterCross",
+      "U": "guardHigh",
+      "D": "dodgeL"
     },
     "R": {
-      "L": "cross",
-      "R": "dodgeR",
-      "U": "dodgeR",
-      "D": "hook"
+      "N": "forward",
+      "L": "leftHook",
+      "R": "powerCross",
+      "U": "risingUppercut",
+      "D": "bodyHook"
+    },
+    "U": {
+      "N": "raise",
+      "L": "highHookL",
+      "R": "highHookR",
+      "U": "doubleUpper",
+      "D": "feint"
+    },
+    "D": {
+      "N": "crouch",
+      "L": "slipJab",
+      "R": "bodyCross",
+      "U": "lowUpper",
+      "D": "guardLow"
     }
   },
   "presets": [
@@ -41,29 +47,32 @@
       "trigger": [
         "N:L",
         "N:L",
-        "N:R"
+        "R:R"
       ],
       "moves": [
         "jab",
         "jab",
-        "cross",
-        "hook"
-      ]
+        "powerCross"
+      ],
+      "windowMs": 2500,
+      "priority": 10
     },
     {
       "id": "wings",
       "name": "Asas de Aço",
       "category": "boxe",
       "trigger": [
-        "N:D",
-        "N:U",
-        "N:R"
+        "U:L",
+        "U:R",
+        "D:U"
       ],
       "moves": [
-        "hook",
-        "upper",
-        "cross"
-      ]
+        "highHookL",
+        "highHookR",
+        "lowUpper"
+      ],
+      "windowMs": 2500,
+      "priority": 10
     },
     {
       "id": "storm",
@@ -80,53 +89,62 @@
         "cross",
         "jab",
         "cross"
-      ]
-    },
-    {
-      "id": "lunar",
-      "name": "Impacto Lunar",
-      "category": "boxe",
-      "trigger": [
-        "U:L",
-        "U:R",
-        "N:U"
       ],
-      "moves": [
-        "jab",
-        "cross",
-        "upper"
-      ]
+      "windowMs": 2500,
+      "priority": 10
     },
     {
       "id": "counter",
       "name": "Contra-ataque Sombrio",
       "category": "defesa",
       "trigger": [
-        "D:U",
-        "L:L",
-        "N:R"
+        "L:U",
+        "D:L",
+        "R:R"
       ],
       "moves": [
-        "dodgeL",
-        "cross",
-        "hook"
-      ]
+        "slipJab",
+        "powerCross"
+      ],
+      "windowMs": 2500,
+      "priority": 10
+    },
+    {
+      "id": "fury",
+      "name": "Fúria do AnjoNoite",
+      "category": "boxe",
+      "trigger": [
+        "N:L",
+        "R:R",
+        "R:L",
+        "D:U"
+      ],
+      "moves": [
+        "jab",
+        "powerCross",
+        "leftHook",
+        "lowUpper"
+      ],
+      "windowMs": 2500,
+      "priority": 10
     },
     {
       "id": "nightdance",
       "name": "Dança da Meia-Noite",
       "category": "dança",
       "trigger": [
-        "N:U",
-        "N:D",
-        "N:U",
-        "N:D"
+        "U:U",
+        "D:D",
+        "L:R",
+        "R:L"
       ],
       "moves": [
         "dance",
         "wave",
         "victory"
-      ]
+      ],
+      "windowMs": 2500,
+      "priority": 10
     },
     {
       "id": "classic",
@@ -136,17 +154,21 @@
       "moves": [
         "jab",
         "cross"
-      ]
+      ],
+      "windowMs": 2500,
+      "priority": 10
     },
     {
-      "id": "celebrate",
+      "id": "orbital",
       "name": "Vitória orbital",
       "category": "dança",
       "trigger": [],
       "moves": [
         "wave",
         "victory"
-      ]
+      ],
+      "windowMs": 2500,
+      "priority": 10
     }
   ]
 }

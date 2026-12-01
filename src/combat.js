@@ -14,6 +14,9 @@ upper:{label:'Uppercut [U]',duration:.65,hit:.55,damage:18,cost:15,reach:1.65,si
 kick:{label:'Chute [I]',duration:.77,hit:.52,damage:19,cost:17,reach:2.3,side:1},
 dodgeL:{label:'Esquiva E [Q]',duration:.42,cost:5},dodgeR:{label:'Esquiva D [E]',duration:.42,cost:5},
 dance:{label:'Dança circuito [1]',duration:3.2,cost:0},wave:{label:'Passo orbital [2]',duration:3,cost:0},victory:{label:'Vitória [3]',duration:2.4,cost:0}};
+const variants=[["highPunch","Soco alto","jab",0,1.05,0.02,0.12,0],["bodyJab","Jab no corpo","jab",0,0.94,-0.12,-0.2,0],["retreatJab","Jab em recuo","jab",0,0.95,0,0,-0.7],["counterCross","Contra direto","cross",1,1.1,0.02,0,-0.2],["leftHook","Gancho avançando","hook",0,1.05,0,0,0.8],["powerCross","Direto de potência","cross",1,1.28,0,0,0.85],["risingUppercut","Uppercut avançando","upper",1,1.12,0.06,0,0.7],["bodyHook","Gancho no corpo","hook",1,1.05,-0.12,-0.2,0.45],["highHookL","Gancho alto E","hook",0,1,0.08,0.18,0],["highHookR","Gancho alto D","hook",1,1,0.08,0.18,0],["doubleUpper","Uppercut duplo","upper",0,1.1,0.08,0.1,0],["slipJab","Esquiva com jab","jab",0,1,-0.14,-0.1,0.2],["bodyCross","Direto no corpo","cross",1,1.08,-0.13,-0.2,0],["lowUpper","Uppercut de baixo","upper",1,1.12,-0.18,0,0.25]];
+for(const [id,label,style,side,power,crouch,high,lunge] of variants){const base=moves[style];moves[id]={...base,label,style,side,damage:Math.round(base.damage*power),cost:Math.round(base.cost*power),crouch,high,lunge};}
+moves.feint={label:'Finta alta',duration:.26,cost:2};
 function allowed(def,id){return Object.prototype.hasOwnProperty.call(moves,id)&&!(def.boxing&&id==='kick');}
 function durationFor(def,id){return moves[id].duration/(moves[id].damage?(def.tempo||1.12):1);}
 function punchEnvelope(p,hit){const smooth=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);};return p<hit?smooth(p/hit):1-smooth((p-hit)/(1-hit));}
