@@ -2,9 +2,19 @@
 
 ![WMK Steel Warriors](assets/logo.svg)
 
-**Simulador independente de robótica esportiva, combate e animação 3D — v0.1.0 Alpha.**
+**Simulador independente de robótica esportiva, combate e animação 3D — v0.2.0 Alpha.**
 
 Crie sua identidade no Circuito Ferronexo: equipes de engenharia disputam duelos esportivos entre máquinas humanoides. O jogador pilota, treina e programa sequências de movimentos. Todos os modelos, personagens e elementos gráficos deste protótipo foram desenhados para este projeto.
+
+**Criado por Walney Moreira Klein — walneyk@hotmail.com**
+
+## Novidades 0.2.0
+
+- AnjoNoite, boxeador exclusivo com armadura escura e detalhes violetas.
+- Dois controles touch: movimento contínuo e golpes direcionais ao soltar, guarda e combo.
+- Fila de golpes, animações aceleradas, faíscas, reação ao impacto e tremor leve.
+- Três temas de arena (mesma geometria base), painéis flutuantes e layout local.
+- [Manual das melhorias e controles](manuais/versao-020.html).
 
 ## Executar no Windows (recomendado)
 
@@ -28,7 +38,7 @@ GitHub Pages: em Settings → Pages → Deploy from a branch → main / (root) �
 
 ## Protótipo
 
-- Arena industrial 3D, três chassis originais com atributos diferentes e robôs articulados procedurais.
+- Arena industrial 3D, quatro chassis originais com atributos diferentes e robôs articulados procedurais.
 - Duelo contra bot de regras, treino livre e seleção de oponentes.
 - Golpes, guarda, esquiva, danças, comemorações, energia, aquecimento, dano simplificado e placar.
 - Treinador: gravar uma sequência de presets, reproduzir, exportar/importar JSON e salvar no navegador.
