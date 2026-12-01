@@ -2,11 +2,18 @@
 
 ![WMK Steel Warriors](assets/logo.svg)
 
-**Simulador independente de robótica esportiva, combate e animação 3D — v0.6.0 Kinetic.**
+**Simulador independente de robótica esportiva, combate e animação 3D — v0.6.1 Boxing Fix.**
 
 Crie sua identidade no Circuito Ferronexo: equipes de engenharia disputam duelos esportivos entre máquinas humanoides. O jogador pilota, treina e programa sequências de movimentos. Todos os modelos, personagens e elementos gráficos deste protótipo foram desenhados para este projeto.
 
 **Criado por Walney Moreira Klein — walneyk@hotmail.com**
+
+## Correção 0.6.1
+
+- HUD separado da área 3D, câmera afastada e escala visual reduzida em 12%.
+- Punhos reduzidos, base de guarda escalonada, quatro clips revisados.
+- Dano arcade novamente baseado em alcance, orientação e esquiva; a colisão experimental do punho não veta mais acertos. Não é simulação física.
+- Validação visual pendente.
 
 ## Novidades 0.6.0 — Kinetic Boxing
 
