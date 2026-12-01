@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "lesson-1",
+      "name": "Jab",
+      "command": "N:L",
+      "move": "jab",
+      "description": "Deixe A neutro e incline B à esquerda.",
+      "required": 3
+    },
+    {
+      "id": "lesson-2",
+      "name": "Direto",
+      "command": "N:R",
+      "move": "cross",
+      "description": "Deixe A neutro e incline B à direita.",
+      "required": 3
+    },
+    {
+      "id": "lesson-3",
+      "name": "Gancho avançando",
+      "command": "R:L",
+      "move": "leftHook",
+      "description": "A para direita e B para esquerda.",
+      "required": 3
+    },
+    {
+      "id": "lesson-4",
+      "name": "Direto de potência",
+      "command": "R:R",
+      "move": "powerCross",
+      "description": "Ambos para direita.",
+      "required": 3
+    },
+    {
+      "id": "lesson-5",
+      "name": "Uppercut de baixo",
+      "command": "D:U",
+      "move": "lowUpper",
+      "description": "A para baixo e B para cima.",
+      "required": 3
+    },
+    {
+      "id": "lesson-6",
+      "name": "Guarda alta",
+      "command": "L:U",
+      "move": "guardHigh",
+      "description": "A para esquerda e B para cima.",
+      "required": 3
+    },
+    {
+      "id": "lesson-7",
+      "name": "Guarda baixa",
+      "command": "D:D",
+      "move": "guardLow",
+      "description": "Ambos para baixo.",
+      "required": 3
+    },
+    {
+      "id": "lesson-8",
+      "name": "Gancho alto direito",
+      "command": "U:R",
+      "move": "highHookR",
+      "description": "A para cima e B para direita.",
+      "required": 3
+    }
+  ]
+}

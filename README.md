@@ -2,11 +2,19 @@
 
 ![WMK Steel Warriors](assets/logo.svg)
 
-**Simulador independente de robótica esportiva, combate e animação 3D — v0.4.0 Alpha.**
+**Simulador independente de robótica esportiva, combate e animação 3D — v0.5.0 Arcade.**
 
 Crie sua identidade no Circuito Ferronexo: equipes de engenharia disputam duelos esportivos entre máquinas humanoides. O jogador pilota, treina e programa sequências de movimentos. Todos os modelos, personagens e elementos gráficos deste protótipo foram desenhados para este projeto.
 
 **Criado por Walney Moreira Klein — walneyk@hotmail.com**
+
+## Novidades 0.5.0 — Arcade Academy
+
+- Interface dedicada ao fliperama, sem Motion Deck e sem botões de golpes individuais.
+- Arena, treino livre e academia guiada com oito aulas externas e três repetições por técnica.
+- Joysticks abaixo da arena; direções-alvo destacadas; instrutor demonstra automaticamente.
+- Configurações e biblioteca em painel separado.
+- [Manual Arcade Academy](manuais/academy.html).
 
 ## Novidades 0.4.0 — Arcade Engine
 
